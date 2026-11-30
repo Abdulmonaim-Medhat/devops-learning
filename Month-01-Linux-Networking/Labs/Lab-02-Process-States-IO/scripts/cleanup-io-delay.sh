@@ -5,7 +5,7 @@ LAB_DIR="/var/lib/io-lab"
 IMAGE="$LAB_DIR/backing.img"
 
 if dmsetup info io-delay >/dev/null 2>&1; then
-  dmsetup remove io-delay
+  dmsetup --noudevrules --noudevsync remove io-delay
 fi
 
 if [[ -f "$IMAGE" ]]; then
