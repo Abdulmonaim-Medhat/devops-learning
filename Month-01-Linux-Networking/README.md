@@ -27,3 +27,4 @@ Labs may use local virtual machines, containers, or cloud resources depending on
 ## Labs
 
 - [Lab 01 — Linux Fundamentals](Labs/Lab-01-Linux-Fundamentals/README.md)
+- [Lab 02 — Process States & Storage I/O](Labs/Lab-02-Process-States-IO/README.md)
